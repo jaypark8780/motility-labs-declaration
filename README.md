@@ -1,6 +1,6 @@
 # The Motility Labs Declaration
 
-[한국어](#motility-labs-선언) · Website: [www.motilitylabs.com](https://www.motilitylabs.com)
+**English** · [한국어](#motility-labs-선언) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · Website: [www.motilitylabs.com](https://www.motilitylabs.com)
 
 Male infertility affects families around the world, and concern about it is growing. Yet accurate tools for sperm analysis are still out of reach for many.
 
